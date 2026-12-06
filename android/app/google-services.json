@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "673925060921",
+    "firebase_url": "https://smart-parcel-box-c8ef0-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-parcel-box-c8ef0",
+    "storage_bucket": "smart-parcel-box-c8ef0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673925060921:android:9d0c949628abf1a50cf0e8",
+        "android_client_info": {
+          "package_name": "com.example.smart_parcel_box_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "673925060921-4a4hv20osgisq1tilutdknv29tslvmql.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_parcel_box_app",
+            "certificate_hash": "f30c398e6adb053b58ea42ee5fb2cc7f34fffa86"
+          }
+        },
+        {
+          "client_id": "673925060921-fprdurk3ds3br2eumooj9bj2dprlb1p1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCth8sm0HRo9Kc80cPqT7dE9PnfGvzZzF4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "673925060921-fprdurk3ds3br2eumooj9bj2dprlb1p1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
